@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Aries",
+    "icon": "♈"
+  },
+  {
+    "id": 2,
+    "name": "Taurus",
+    "icon": "♉"
+  },
+  {
+    "id": 3,
+    "name": "Gemini",
+    "icon": "♊"
+  },
+  {
+    "id": 4,
+    "name": "Cancer",
+    "icon": "♋"
+  },
+  {
+    "id": 5,
+    "name": "Leo",
+    "icon": "♌"
+  },
+  {
+    "id": 6,
+    "name": "Virgo",
+    "icon": "♍"
+  },
+  {
+    "id": 7,
+    "name": "Libra",
+    "icon": "♎"
+  },
+  {
+    "id": 8,
+    "name": "Scorpio",
+    "icon": "♏"
+  },
+  {
+    "id": 9,
+    "name": "Sagittarius",
+    "icon": "♐"
+  },
+  {
+    "id": 10,
+    "name": "Capricorn",
+    "icon": "♑"
+  },
+  {
+    "id": 11,
+    "name": "Aquarius",
+    "icon": "♒"
+  },
+  {
+    "id": 12,
+    "name": "Pisces",
+    "icon": "♓"
+  }
+]
