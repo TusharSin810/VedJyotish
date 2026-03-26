@@ -2,7 +2,7 @@ import PredictionCard from "./PredictionCard";
 
 export default function Prediction() {
   return (
-    <div className="bg-primary relative flex justify-center md:py-10">
+    <div className="relative flex justify-center md:py-10">
         <div className="realtive flex justify-evenly gap-y-8 flex-wrap w-5/6">
             <PredictionCard
             icon="♥️"

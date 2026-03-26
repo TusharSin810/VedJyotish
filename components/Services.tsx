@@ -10,7 +10,7 @@ import { OutlineButton } from "./Button";
 
 export default function Services() {
   return (
-    <div className="bg-primary relative flex justify-center p-6 pt-12">
+    <div className="relative flex justify-center p-6 pt-12">
       <div className="flex flex-wrap justify-evenly w-5/6 gap-y-6">
 
         {/* CARD 1 */}
@@ -51,7 +51,7 @@ export default function Services() {
         >
           <CardHeader>
             <CardTitle className="text-primary text-center font-bold">
-              SunSigns Compatibility
+              Sunsigns Compatibility
             </CardTitle>
           </CardHeader>
           <CardContent className="text-center text-secondary">

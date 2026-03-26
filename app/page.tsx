@@ -5,7 +5,7 @@ import Services from "@/components/Services";
 
 export default function Home() {
   return (
-    <div>
+    <div className="w-full h-full bg-[linear-gradient(180deg,#F59E0B_0%,#FDE68A_10%,#FEF3C7_30%,#FDF6E3_100%)]">
       <HeroSection />
       <Prediction />
       <CarouselPart />

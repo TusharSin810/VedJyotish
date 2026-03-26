@@ -10,7 +10,7 @@ import zodiac from "@/lib/zodiac.json"
 
 export default function CarouselSpacing() {
   return (
-    <div className="bg-primary relative w-full flex justify-center py-4 px-6 pt-14">
+    <div className="relative w-full flex justify-center py-4 px-6 pt-14">
     <Carousel className="w-5/6">
     <CarouselContent className="-ml-1">
         {zodiac.map((sign) => (

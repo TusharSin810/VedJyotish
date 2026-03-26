@@ -8,7 +8,7 @@ export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
 
   return (
-    <nav className="relative z-20 flex items-center justify-between px-6 md:px-10 py-5">
+    <nav className="relative z-20 flex items-center justify-between px-6 md:px-10 py-2">
       <div className="flex items-center gap-2">
         <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
           <path

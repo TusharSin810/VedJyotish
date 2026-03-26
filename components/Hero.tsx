@@ -10,7 +10,7 @@ const StarCanvas = dynamic(() => import("./Star"), { ssr: false });
 export default function HeroSection() {
   return (
     <section
-      className="relative w-full pb-10 flex flex-col bg-[linear-gradient(180deg,#F59E0B_0%,#FDE68A_40%,#FEF3C7_75%,#FDF6E3_100%)]"
+      className="relative w-full h-screen pb-10 flex flex-col"
     >
       <StarCanvas />
       <Navbar />
