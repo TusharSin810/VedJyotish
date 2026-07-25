@@ -3,6 +3,7 @@
 import Link from "next/link";
 import { useState } from "react";
 import { OutlineButton } from "./Button";
+import { signIn } from "next-auth/react";
 
 export default function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
@@ -38,7 +39,9 @@ export default function Navbar() {
         )}
       </div>
         <div className="hidden md:block">
-            <OutlineButton onClick={() => {}}>
+            <OutlineButton onClick={() => {
+              signIn("google");
+            }}>
                 Register
             </OutlineButton>
         </div>
